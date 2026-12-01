@@ -1,0 +1,8 @@
+notebook
+numpy
+matplotlib
+netCDF4
+xarray
+dask
+pillow
+# Original simulation data are not included.
